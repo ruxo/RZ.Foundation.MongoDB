@@ -1,6 +1,6 @@
 <Project>
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <LangVersion>preview</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -8,12 +8,12 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- Database -->
-    <PackageVersion Include="MongoDB.Driver" Version="3.12.0" />
+    <PackageVersion Include="MongoDB.Driver" Version="3.14.1" />
     <!-- Core -->
     <PackageVersion Include="MinVer" Version="8.0.0" />
-    <PackageVersion Include="RZ.Foundation" Version="8.4.0" />
+    <PackageVersion Include="RZ.Foundation" Version="8.5.0" />
     <!-- Unit Tests -->
-    <PackageVersion Include="TUnit" Version="1.75.0" />
+    <PackageVersion Include="TUnit" Version="1.92.1" />
     <PackageVersion Include="MongoSandbox.Core" Version="2.0.0" />
     <PackageVersion Include="MongoSandbox8.runtime.win-x64" Version="2.0.0" />
   </ItemGroup>
